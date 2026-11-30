@@ -3,79 +3,43 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Ежедневный рейтинг ставок по российским вкладам и НСЖ.">
-  <title>Ставки — вклады и НСЖ</title>
+  <meta name="description" content="Актуальные ставки по вкладам и полисам НСЖ с отдельным акцентом на срок три месяца.">
+  <title>Ставки по вкладам и НСЖ — 30 ноября 2026</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="sources.css">
 </head>
 <body>
   <main class="shell">
     <header class="hero">
-      <div class="eyebrow">Информационный срез</div>
-      <div class="hero-copy">
-        <div>
-          <p class="kicker">Россия · 11 ноября 2026</p>
-          <h1>Ставки, которые<br><em>стоит сравнить</em></h1>
-        </div>
-        <p class="intro">Топ‑10 вкладов и НСЖ по заявленной доходности на 11 ноября 2026 года. Проверки ставок возобновлены; автоматическое обновление этой страницы пока не подключено.</p>
-      </div>
-      <div class="notice"><strong>Не актуальные предложения</strong><span>Сохранённый срез может содержать устаревшие условия и неточности. Перед оформлением проверьте тариф у банка или страховщика. Это не индивидуальная финансовая рекомендация.</span></div>
+      <div class="hero-top"><span class="brand">СТАВКИ</span><time datetime="2026-11-30">30 ноября 2026</time></div>
+      <h1>Актуальные ставки по вкладам<br>и полисам НСЖ</h1>
+      <p class="hero-sub">Сравнение предложений с акцентом на срок 3 месяца</p>
     </header>
-
     <nav class="tabs" aria-label="Разделы рейтинга">
-      <button class="tab active" data-target="deposits">Вклады <span>10</span></button>
-      <button class="tab" data-target="life">НСЖ <span>10</span></button>
+      <button class="tab active" data-target="deposits" aria-selected="true">Вклады <span>10</span></button>
+      <button class="tab" data-target="life" aria-selected="false">НСЖ <span>10</span></button>
       <a href="#methodology">Как читать рейтинг</a>
     </nav>
-
     <section id="deposits" class="panel active" aria-labelledby="deposit-heading">
-      <div class="section-heading">
-        <div><p class="kicker">Категория 01</p><h2 id="deposit-heading">Вклады</h2></div>
-        <p>Максимальные заявленные ставки. Отдельно учитывайте срок, лимит суммы и статус клиента.</p>
-      </div>
-      <div class="cards">
-        <article class="rate-card featured"><div class="rank">01</div><div class="card-main"><p>Яндекс Банк</p><h3>Вклад с турбо‑ставкой</h3><small>14 дней · 10–200 тыс. ₽</small><div class="source-action"><a class="source-button" href="https://www.sravni.ru/vklady/pod-20-procentov/" target="_blank" rel="noopener noreferrer" aria-label="Источник: sravni.ru, открыть в новой вкладке">Источник <span aria-hidden="true">↗</span></a><span class="source-domain">sravni.ru</span></div></div><div class="rate">30<sup>%</sup><span>годовых</span></div><div class="change base">База</div></article>
-        <article class="rate-card"><div class="rank">02</div><div class="card-main"><p>Банк ДОМ.РФ</p><h3>Надёжный прайм</h3><small>91/181 день · 10–50 тыс. ₽</small><div class="source-action"><a class="source-button" href="https://finuslugi.ru/navigator/nakopit-i-sohranit/stat_v-kakoy-bank-polozhit-dengi-pod-protsenty-v-2026" target="_blank" rel="noopener noreferrer" aria-label="Источник: finuslugi.ru, открыть в новой вкладке">Источник <span aria-hidden="true">↗</span></a><span class="source-domain">finuslugi.ru</span></div></div><div class="rate">22<sup>%</sup><span>годовых</span></div><div class="change base">База</div></article>
-        <article class="rate-card"><div class="rank">03</div><div class="card-main"><p>МКБ</p><h3>Преимущество Промо</h3><small>95 дней · 50–300 тыс. ₽</small><div class="source-action"><a class="source-button" href="https://finuslugi.ru/navigator/nakopit-i-sohranit/stat_v-kakoy-bank-polozhit-dengi-pod-protsenty-v-2026" target="_blank" rel="noopener noreferrer" aria-label="Источник: finuslugi.ru, открыть в новой вкладке">Источник <span aria-hidden="true">↗</span></a><span class="source-domain">finuslugi.ru</span></div></div><div class="rate">20<sup>%</sup><span>годовых</span></div><div class="change base">База</div></article>
-        <article class="rate-card"><div class="rank">04</div><div class="card-main"><p>ПСБ</p><h3>Народный вклад</h3><small>32–122 дня · 10–150 тыс. ₽</small><div class="source-action"><a class="source-button" href="https://www.sravni.ru/vklady/pod-20-procentov/" target="_blank" rel="noopener noreferrer" aria-label="Источник: sravni.ru, открыть в новой вкладке">Источник <span aria-hidden="true">↗</span></a><span class="source-domain">sravni.ru</span></div></div><div class="rate">20<sup>%</sup><span>годовых</span></div><div class="change base">База</div></article>
-        <article class="rate-card"><div class="rank">05</div><div class="card-main"><p>Альфа‑Банк</p><h3>Альфа‑Вклад Зарплатный</h3><small>62 дня · от 10 тыс. ₽</small><div class="source-action"><a class="source-button" href="https://www.sravni.ru/vklady/pod-20-procentov/" target="_blank" rel="noopener noreferrer" aria-label="Источник: sravni.ru, открыть в новой вкладке">Источник <span aria-hidden="true">↗</span></a><span class="source-domain">sravni.ru</span></div></div><div class="rate">19,83<sup>%</sup><span>годовых</span></div><div class="change base">База</div></article>
-        <article class="rate-card"><div class="rank">06</div><div class="card-main"><p>Сбер</p><h3>Выгодный старт +</h3><small>91 день · 10–100 тыс. ₽</small><div class="source-action"><a class="source-button" href="https://www.sravni.ru/vklady/pod-20-procentov/" target="_blank" rel="noopener noreferrer" aria-label="Источник: sravni.ru, открыть в новой вкладке">Источник <span aria-hidden="true">↗</span></a><span class="source-domain">sravni.ru</span></div></div><div class="rate">19<sup>%</sup><span>годовых</span></div><div class="change base">База</div></article>
-        <article class="rate-card"><div class="rank">07</div><div class="card-main"><p>Локо‑Банк</p><h3>Локо‑Вклад. Финуслуги Старт</h3><small>182 дня · 100–600 тыс. ₽</small><div class="source-action"><a class="source-button" href="https://finuslugi.ru/navigator/nakopit-i-sohranit/stat_v-kakoy-bank-polozhit-dengi-pod-protsenty-v-2026" target="_blank" rel="noopener noreferrer" aria-label="Источник: finuslugi.ru, открыть в новой вкладке">Источник <span aria-hidden="true">↗</span></a><span class="source-domain">finuslugi.ru</span></div></div><div class="rate">16,5<sup>%</sup><span>годовых</span></div><div class="change base">База</div></article>
-        <article class="rate-card"><div class="rank">08</div><div class="card-main"><p>МКБ</p><h3>Преимущество+</h3><small>95 дней · 10 тыс.–1 млн ₽</small><div class="source-action"><a class="source-button" href="https://finuslugi.ru/navigator/nakopit-i-sohranit/stat_v-kakoy-bank-polozhit-dengi-pod-protsenty-v-2026" target="_blank" rel="noopener noreferrer" aria-label="Источник: finuslugi.ru, открыть в новой вкладке">Источник <span aria-hidden="true">↗</span></a><span class="source-domain">finuslugi.ru</span></div></div><div class="rate">16,5<sup>%</sup><span>годовых</span></div><div class="change base">База</div></article>
-        <article class="rate-card"><div class="rank">09</div><div class="card-main"><p>Газпромбанк</p><h3>Вклад</h3><small>от 120 дней · от 100 тыс. ₽</small><div class="source-action"><a class="source-button" href="https://1000bankov.ru/vklad/" target="_blank" rel="noopener noreferrer" aria-label="Источник: 1000bankov.ru, открыть в новой вкладке">Источник <span aria-hidden="true">↗</span></a><span class="source-domain">1000bankov.ru</span></div></div><div class="rate">16<sup>%</sup><span>годовых</span></div><div class="change base">База</div></article>
-        <article class="rate-card"><div class="rank">10</div><div class="card-main"><p>МТС Банк</p><h3>Вклад</h3><small>30–90 дней · от 1 ₽</small><div class="source-action"><a class="source-button" href="https://1000bankov.ru/vklad/" target="_blank" rel="noopener noreferrer" aria-label="Источник: 1000bankov.ru, открыть в новой вкладке">Источник <span aria-hidden="true">↗</span></a><span class="source-domain">1000bankov.ru</span></div></div><div class="rate">15,5<sup>%</sup><span>годовых</span></div><div class="change base">База</div></article>
-      </div>
-      <p class="source-line">Источники: <a href="https://www.sravni.ru/vklady/pod-20-procentov/" target="_blank" rel="noopener">Сравни</a>, <a href="https://finuslugi.ru/navigator/nakopit-i-sohranit/stat_v-kakoy-bank-polozhit-dengi-pod-protsenty-v-2026" target="_blank" rel="noopener">Финуслуги</a>, <a href="https://1000bankov.ru/vklad/" target="_blank" rel="noopener">1000bankov</a>.</p>
+      <div class="section-heading"><div><p class="kicker">91–95 дней и близкие сроки</p><h2 id="deposit-heading">Вклады</h2></div><p>Ставки годовые. Один банк может встречаться несколько раз: каждый срок и тариф — отдельное предложение.</p></div>
+      <div class="cards" id="deposit-cards"></div>
     </section>
-
     <section id="life" class="panel" aria-labelledby="life-heading">
-      <div class="section-heading">
-        <div><p class="kicker">Категория 02</p><h2 id="life-heading">НСЖ</h2></div>
-        <p>Только продукты с опубликованной фиксированной ставкой. Инвестиционный доход с переменной доходностью не сравнивается.</p>
-      </div>
-      <div class="cards">
-        <article class="rate-card featured"><div class="rank">01</div><div class="card-main"><p>СОГАЗ Жизнь</p><h3>Точный расчёт</h3><small>2–60 месяцев · зависит от параметров договора</small><div class="source-action"><a class="source-button" href="https://www.sravni.ru/invest-strahovanie/nszh/" target="_blank" rel="noopener noreferrer" aria-label="Источник: sravni.ru, открыть в новой вкладке">Источник <span aria-hidden="true">↗</span></a><span class="source-domain">sravni.ru</span></div></div><div class="rate">17,31<sup>%</sup><span>до, годовых</span></div><div class="change base">База</div></article>
-        <article class="rate-card"><div class="rank">02</div><div class="card-main"><p>Ренессанс Жизнь</p><h3>Финансовая опора</h3><small>5 лет · единовременный взнос</small><div class="source-action"><a class="source-button" href="https://shop.renlife.ru/articles/dohodnost-po-programmam-nszh" target="_blank" rel="noopener noreferrer" aria-label="Источник: shop.renlife.ru, открыть в новой вкладке">Источник <span aria-hidden="true">↗</span></a><span class="source-domain">shop.renlife.ru</span></div></div><div class="rate">16<sup>%</sup><span>годовых</span></div><div class="change base">База</div></article>
-        <article class="rate-card"><div class="rank">03</div><div class="card-main"><p>Ренессанс Жизнь</p><h3>Выгодный старт</h3><small>3 месяца · единовременный взнос</small><div class="source-action"><a class="source-button" href="https://shop.renlife.ru/articles/dohodnost-po-programmam-nszh" target="_blank" rel="noopener noreferrer" aria-label="Источник: shop.renlife.ru, открыть в новой вкладке">Источник <span aria-hidden="true">↗</span></a><span class="source-domain">shop.renlife.ru</span></div></div><div class="rate">16<sup>%</sup><span>годовых</span></div><div class="change base">База</div></article>
-        <article class="rate-card"><div class="rank">04</div><div class="card-main"><p>АльфаСтрахование‑Жизнь</p><h3>Fort Knox</h3><small>6 месяцев · единовременный взнос</small><div class="source-action"><a class="source-button" href="https://www.sravni.ru/invest-strahovanie/nszh/" target="_blank" rel="noopener noreferrer" aria-label="Источник: sravni.ru, открыть в новой вкладке">Источник <span aria-hidden="true">↗</span></a><span class="source-domain">sravni.ru</span></div></div><div class="rate">14,5<sup>%</sup><span>годовых</span></div><div class="change base">База</div></article>
-        <article class="rate-card"><div class="rank">05</div><div class="card-main"><p>АльфаСтрахование‑Жизнь</p><h3>Fort Knox</h3><small>3 месяца · единовременный взнос</small><div class="source-action"><a class="source-button" href="https://www.sravni.ru/invest-strahovanie/nszh/" target="_blank" rel="noopener noreferrer" aria-label="Источник: sravni.ru, открыть в новой вкладке">Источник <span aria-hidden="true">↗</span></a><span class="source-domain">sravni.ru</span></div></div><div class="rate">13,6<sup>%</sup><span>годовых</span></div><div class="change base">База</div></article>
-        <article class="rate-card"><div class="rank">06</div><div class="card-main"><p>АльфаСтрахование‑Жизнь</p><h3>Защищённый капитал</h3><small>5 лет · единовременный взнос</small><div class="source-action"><a class="source-button" href="https://www.sravni.ru/invest-strahovanie/nszh/" target="_blank" rel="noopener noreferrer" aria-label="Источник: sravni.ru, открыть в новой вкладке">Источник <span aria-hidden="true">↗</span></a><span class="source-domain">sravni.ru</span></div></div><div class="rate">12,72<sup>%</sup><span>годовых</span></div><div class="change base">База</div></article>
-        <article class="rate-card"><div class="rank">07</div><div class="card-main"><p>РСХБ‑Страхование жизни</p><h3>Безусловный доход</h3><small>5 лет · от 30 тыс. ₽</small><div class="source-action"><a class="source-button" href="https://rshbins-life.ru/insurance-plans/savings/bezuslovnyy-dokhod-5-let/" target="_blank" rel="noopener noreferrer" aria-label="Источник: rshbins-life.ru, открыть в новой вкладке">Источник <span aria-hidden="true">↗</span></a><span class="source-domain">rshbins-life.ru</span></div></div><div class="rate">12,5<sup>%</sup><span>годовых</span></div><div class="change base">База</div></article>
-        <article class="rate-card"><div class="rank">08</div><div class="card-main"><p>АльфаСтрахование‑Жизнь</p><h3>Защищённый капитал</h3><small>2 года · единовременный взнос</small><div class="source-action"><a class="source-button" href="https://www.sravni.ru/invest-strahovanie/nszh/" target="_blank" rel="noopener noreferrer" aria-label="Источник: sravni.ru, открыть в новой вкладке">Источник <span aria-hidden="true">↗</span></a><span class="source-domain">sravni.ru</span></div></div><div class="rate">11,5<sup>%</sup><span>годовых</span></div><div class="change base">База</div></article>
-        <article class="rate-card"><div class="rank">09</div><div class="card-main"><p>Ренессанс Жизнь</p><h3>Копилка Плюс</h3><small>2 года · ежемесячные взносы</small><div class="source-action"><a class="source-button" href="https://www.sravni.ru/invest-strahovanie/nszh/" target="_blank" rel="noopener noreferrer" aria-label="Источник: sravni.ru, открыть в новой вкладке">Источник <span aria-hidden="true">↗</span></a><span class="source-domain">sravni.ru</span></div></div><div class="rate">10,3<sup>%</sup><span>годовых</span></div><div class="change base">База</div></article>
-        <article class="rate-card"><div class="rank">10</div><div class="card-main"><p>Ингосстрах Жизнь</p><h3>Гарантированный доход ПРОМО</h3><small>3 месяца · единовременный взнос</small><div class="source-action"><a class="source-button" href="https://www.sravni.ru/invest-strahovanie/nszh/" target="_blank" rel="noopener noreferrer" aria-label="Источник: sravni.ru, открыть в новой вкладке">Источник <span aria-hidden="true">↗</span></a><span class="source-domain">sravni.ru</span></div></div><div class="rate">7,6<sup>%</sup><span>годовых</span></div><div class="change base">База</div></article>
-      </div>
-      <p class="source-line">Источники: <a href="https://www.sravni.ru/invest-strahovanie/nszh/" target="_blank" rel="noopener">Сравни</a>, <a href="https://rshbins-life.ru/insurance-plans/savings/bezuslovnyy-dokhod-5-let/" target="_blank" rel="noopener">РСХБ‑Страхование жизни</a>, <a href="https://shop.renlife.ru/articles/dohodnost-po-programmam-nszh" target="_blank" rel="noopener">Ренессанс Жизнь</a>.</p>
+      <div class="section-heading"><div><p class="kicker">Короткие полисы — первыми</p><h2 id="life-heading">НСЖ</h2></div><p>Сначала полисы на 3 месяца, затем другие сроки. Доходность НСЖ не равна условиям банковского вклада.</p></div>
+      <div class="cards" id="life-cards"></div>
     </section>
-
     <section id="methodology" class="methodology">
       <p class="kicker">Методика</p>
-      <div class="method-grid"><h2>Цифры без ложной сопоставимости.</h2><div><p><strong>Вклады.</strong> Рейтинг построен по максимальной опубликованной годовой ставке. Перед оформлением проверьте доступность промоусловия, лимит и срок на странице банка.</p><p><strong>НСЖ.</strong> Это не вклад: страховка может предусматривать выкупную сумму при досрочном прекращении, а средства не застрахованы в системе АСВ. Поэтому фиксированные ставки показаны отдельно от переменного инвестиционного дохода.</p><p><strong>Изменения.</strong> После первого среза рядом с каждой строкой появится изменение в процентных пунктах относительно предыдущего дня.</p></div></div>
+      <div class="method-grid"><h2>Сравнивайте одинаковые сроки и условия.</h2><div>
+        <p><strong>Дата:</strong> 30 ноября 2026. Источники открываются кнопкой в каждой строке. Публикуемые ставки могут зависеть от статуса нового клиента, способа оформления, лимита суммы и срока; окончательные условия — в договоре.</p>
+        <p><strong>Изменение:</strong> разница с опубликованным срезом от 11 ноября показана только для сопоставимого тарифа и срока. «Новое» означает новую строку рейтинга, а не обязательно запуск продукта.</p>
+        <p><strong>НСЖ:</strong> полисы не являются вкладами. Уточняйте выкупную сумму при досрочном расторжении. Ставка «до» может относиться лишь к части сроков. Это не индивидуальная финансовая рекомендация.</p>
+      </div></div>
     </section>
-    <footer><span>Ставки · вклады и НСЖ</span><span>Данные проверены 11.11.2026 · не является инвестиционной рекомендацией</span></footer>
+    <footer><span>Ставки · вклады и НСЖ</span><span>Проверено 30.11.2026 · условия могут меняться</span></footer>
   </main>
   <script src="app.js"></script>
 </body>
