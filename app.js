@@ -126,8 +126,9 @@ function renderCards(target, items) {
 
 function updateLists() {
   const hidePromo = document.getElementById('hide-promo').checked;
-  const visibleDeposits = deposits.filter(item => !hidePromo || !item.promo).slice(0, 10);
-  const visibleLife = life.filter(item => !hidePromo || !item.promo).slice(0, 10);
+  const isThreeMonth = item => item.term === '3 месяца' || /^(?:90|91|92|93|94|95) (?:день|дня|дней)$/.test(item.term);
+  const visibleDeposits = deposits.filter(item => isThreeMonth(item) && (!hidePromo || !item.promo)).slice(0, 10);
+  const visibleLife = life.filter(item => isThreeMonth(item) && (!hidePromo || !item.promo)).slice(0, 10);
   renderCards('deposit-cards', visibleDeposits);
   renderCards('life-cards', visibleLife);
   document.getElementById('deposit-count').textContent = visibleDeposits.length;
