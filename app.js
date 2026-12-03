@@ -73,6 +73,26 @@ life[0].terms = '30–500 тыс. ₽ · промопродукт, один по
 life[2].featured = true;
 life.sort((a, b) => Number(b.rate.replace(',', '.')) - Number(a.rate.replace(',', '.')));
 
+// Подтверждённый срез 3 декабря 2026 года; старые карточки выше не публикуются.
+deposits.splice(0, deposits.length,
+  {company:'Банк ДОМ.РФ',name:'Надёжный прайм',term:'91 день',terms:'10–50 тыс. ₽ · новый клиент Финуслуг',rate:'22',promo:true,source:'https://finuslugi.ru/vklady/nadezhnyy-praym-34051',logo:'domrfbank.ru'},
+  {company:'Сбер',name:'Выгодный старт +',term:'91 день',terms:'10–100 тыс. ₽ · без продуктов Сбера до 30.07.2026; только онлайн',rate:'19',promo:true,source:'https://www.sravni.ru/bank/sberbank-rossii/vklad/vigodniy-start-plus/?int_source=mag',logo:'sberbank.ru'},
+  {company:'МКБ',name:'МКБ.Преимущество Промо',term:'95 дней',terms:'50–300 тыс. ₽ · первый вклад на Финуслугах',rate:'18',promo:true,source:'https://finuslugi.ru/vklady/mkb-preimushchestvo-promo-52251',logo:'mkb.ru'},
+  {company:'ПСБ',name:'Народный вклад',term:'91 день',terms:'10–150 тыс. ₽ · новый вкладчик; 20% действует только 32 дня',rate:'18',promo:true,source:'https://finuslugi.ru/vklady/promsvyazbank_narodnyj_vklad',logo:'psbank.ru'},
+  {company:'Банк ДОМ.РФ',name:'Надёжный промо',term:'91 день',terms:'10 тыс.–1 млн ₽ · первый вклад на Финуслугах',rate:'16',promo:true,source:'https://finuslugi.ru/vklady/nadezhnyy-promo-22151',logo:'domrfbank.ru'},
+  {company:'МКБ',name:'МКБ.Преимущество+',term:'95 дней',terms:'10 тыс.–1 млн ₽ · первый вклад на Финуслугах',rate:'16',promo:true,source:'https://finuslugi.ru/vklady/mkb-preimushchestvo-12102',logo:'mkb.ru'},
+  {company:'МКБ',name:'МКБ.Премиальный',term:'95 дней',terms:'1–15 млн ₽ · первый вклад на Финуслугах',rate:'15',promo:true,source:'https://finuslugi.ru/vklady/mkb-premialnyy-16951',logo:'mkb.ru'},
+  {company:'Прио-Внешторгбанк',name:'Давай дружить',term:'91 день',terms:'10–100 тыс. ₽ · новым вкладчикам; оформление в отделении',rate:'15',promo:true,source:'https://priovtb.com/deposits/vklad-davay-druzhit/',logo:'priovtb.com'},
+  {company:'Банк ДОМ.РФ',name:'Мой Дом',term:'3 месяца',terms:'30 тыс.–15 млн ₽ · новый клиент или новые деньги',rate:'14,5',promo:true,source:'https://www.sravni.ru/bank/bank-domrf/vklad/moy-dom/?int_source=mag',logo:'domrfbank.ru'},
+  {company:'Локо-Банк',name:'Локо-Вклад Плюс. Финуслуги',term:'95 дней',terms:'300 тыс.–30 млн ₽',rate:'13,3',promo:false,source:'https://finuslugi.ru/vklady/loko-vklad-plyus-finuslugi-37601',logo:'lockobank.ru'}
+);
+life.splice(0, life.length,
+  {company:'Ренессанс Жизнь',name:'Выгодный старт',term:'3 месяца',terms:'30–500 тыс. ₽ · промопродукт, один полис',rate:'16',promo:true,source:'https://shop.renlife.ru/products/smart-plus',logo:'renlife.ru'},
+  {company:'Согласие-Вита',name:'Фиксированный доход',term:'3 месяца',terms:'от 100 тыс. ₽',rate:'15',promo:false,source:'https://www.sravni.ru/invest-strahovanie/nszh/',logo:'soglasie-vita.ru'},
+  {company:'АльфаСтрахование-Жизнь',name:'Fort Knox',term:'3 месяца',terms:'от 100 тыс. ₽ · доход за весь срок 3,4%',rate:'13,6',promo:false,featured:true,source:'https://api.aslife.ru/onlinetrademarket/api/promo?partner=Aslife_Online&productCode=8935',logo:'alfastrah.ru'},
+  {company:'Ингосстрах-Жизнь',name:'Гарантированный доход ПРОМО',term:'3 месяца',terms:'от 100 тыс. ₽',rate:'12,5',change:'+4,9 п. п.',kind:'up',promo:true,source:'https://www.sravni.ru/invest-strahovanie/nszh/',logo:'ingos.ru'}
+);
+
 function el(tag, className, text) {
   const node = document.createElement(tag);
   if (className) node.className = className;
