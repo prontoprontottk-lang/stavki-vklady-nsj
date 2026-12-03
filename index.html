@@ -3,44 +3,44 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Актуальные ставки по вкладам и полисам НСЖ с отдельным акцентом на срок три месяца.">
+  <meta name="description" content="Актуальные ставки по вкладам и полисам НСЖ. Источник указан у каждого предложения.">
   <title>Ставки по вкладам и НСЖ — 30 ноября 2026</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261130-2">
-  <link rel="stylesheet" href="sources.css?v=20261130-2">
+  <link rel="stylesheet" href="styles.css?v=20261130-3">
+  <link rel="stylesheet" href="sources.css?v=20261130-3">
 </head>
 <body>
   <main class="shell">
     <header class="hero">
       <div class="hero-top"><span class="brand">СТАВКИ</span><time datetime="2026-11-30">30 ноября 2026</time></div>
       <h1>Актуальные ставки по вкладам<br>и полисам НСЖ</h1>
-      <p class="hero-sub">Сравнение предложений с акцентом на срок 3 месяца</p>
     </header>
     <nav class="tabs" aria-label="Разделы рейтинга">
-      <button class="tab active" data-target="deposits" aria-selected="true">Вклады <span>10</span></button>
-      <button class="tab" data-target="life" aria-selected="false">НСЖ <span>10</span></button>
+      <button class="tab active" data-target="deposits" aria-selected="true">Вклады <span id="deposit-count">10</span></button>
+      <button class="tab" data-target="life" aria-selected="false">НСЖ <span id="life-count">10</span></button>
+      <label class="promo-filter"><input type="checkbox" id="hide-promo"><span>Скрыть промо и спецусловия</span></label>
       <a href="#methodology">Как читать рейтинг</a>
     </nav>
     <section id="deposits" class="panel active" aria-labelledby="deposit-heading">
-      <div class="section-heading"><div><p class="kicker">91–95 дней и близкие сроки</p><h2 id="deposit-heading">Вклады</h2></div><p>Ставки годовые. Один банк может встречаться несколько раз: каждый срок и тариф — отдельное предложение.</p></div>
+      <div class="section-heading"><h2 id="deposit-heading">Вклады</h2></div>
       <div class="cards" id="deposit-cards"></div>
     </section>
     <section id="life" class="panel" aria-labelledby="life-heading">
-      <div class="section-heading"><div><p class="kicker">Короткие полисы — первыми</p><h2 id="life-heading">НСЖ</h2></div><p>Сначала полисы на 3 месяца, затем другие сроки. Доходность НСЖ не равна условиям банковского вклада.</p></div>
+      <div class="section-heading"><h2 id="life-heading">НСЖ</h2></div>
       <div class="cards" id="life-cards"></div>
     </section>
     <section id="methodology" class="methodology">
       <p class="kicker">Методика</p>
       <div class="method-grid"><h2>Сравнивайте одинаковые сроки и условия.</h2><div>
         <p><strong>Дата:</strong> 30 ноября 2026. Источники открываются кнопкой в каждой строке. Публикуемые ставки могут зависеть от статуса нового клиента, способа оформления, лимита суммы и срока; окончательные условия — в договоре.</p>
-        <p><strong>Изменение:</strong> разница с опубликованным срезом от 11 ноября показана только для сопоставимого тарифа и срока. «Новое» означает новую строку рейтинга, а не обязательно запуск продукта.</p>
+        <p><strong>Изменение:</strong> разница с опубликованным срезом от 11 ноября показана только для сопоставимого тарифа и срока.</p>
         <p><strong>НСЖ:</strong> полисы не являются вкладами. Уточняйте выкупную сумму при досрочном расторжении. Ставка «до» может относиться лишь к части сроков. Это не индивидуальная финансовая рекомендация.</p>
       </div></div>
     </section>
     <footer><span>Ставки · вклады и НСЖ</span><span>Проверено 30.11.2026 · условия могут меняться</span></footer>
   </main>
-  <script src="app.js?v=20261130-2"></script>
+  <script src="app.js?v=20261130-3"></script>
 </body>
 </html>

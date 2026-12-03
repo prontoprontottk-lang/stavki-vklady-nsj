@@ -1,6 +1,6 @@
-const bankSource = 'https://bankinform.ru/news/143886';
+const bankSource = 'https://finuslugi.ru/vklady/teg_all_offers';
 const nszhSource = 'https://www.sravni.ru/invest-strahovanie/nszh/';
-const renSource = 'https://shop.renlife.ru/articles/dohodnost-po-programmam-nszh';
+const renSource = 'https://shop.renlife.ru/';
 
 // One entry is one offer for one term. Changes are shown only for comparable rows.
 const deposits = [
@@ -29,6 +29,50 @@ const life = [
   {company:'МАКС страхование жизни',name:'Фиксированный доход',term:'20 месяцев',terms:'от 50 тыс. ₽',rate:'9,6',change:'Новое',kind:'new',source:nszhSource}
 ];
 
+const depositSources = [
+  'https://finuslugi.ru/vklady/nadezhnyy-praym-34051',
+  'https://www.sravni.ru/bank/sberbank/vklady/',
+  'https://finuslugi.ru/vklady/mkb-preimushchestvo-promo-52251',
+  'https://finuslugi.ru/vklady/promsvyazbank_narodnyj_vklad',
+  'https://finuslugi.ru/vklady/nadezhnyy-promo-22151',
+  'https://finuslugi.ru/vklady/mkb-preimushchestvo-12102',
+  'https://finuslugi.ru/vklady/mkb-premialnyy-16951',
+  'https://www.sravni.ru/bank/bank-sankt-peterburg/vklad/vigodniy-start/',
+  'https://finuslugi.ru/vklady/mts_bank_mts_dengi',
+  'https://www.sravni.ru/vklady/poisk/'
+];
+const depositLogos = ['domrfbank.ru','sberbank.ru','mkb.ru','psbank.ru','domrfbank.ru','mkb.ru','mkb.ru','bspb.ru','mtsbank.ru','domrfbank.ru'];
+deposits.forEach((item, i) => Object.assign(item, { source: depositSources[i], logo: depositLogos[i], promo: true }));
+Object.assign(deposits[7], {company:'Банк Санкт-Петербург',name:'Выгодный старт',term:'91 день',terms:'10–500 тыс. ₽ · новый клиент',rate:'15'});
+Object.assign(deposits[8], {term:'6 месяцев',terms:'от 10 тыс. ₽ · повышенная ставка для новых вкладчиков',rate:'14'});
+Object.assign(deposits[9], {terms:'30 тыс.–15 млн ₽ · новый клиент или новые деньги'});
+[deposits[8], deposits[9]] = [deposits[9], deposits[8]];
+deposits.push(
+  {company:'МБ РУС Банк',name:'Простой-А',term:'91 день',terms:'500 тыс.–10 млн ₽',rate:'13,64',promo:false,source:'https://finuslugi.ru/vklady/prostoy-a-56001',logo:'mbrusbank.ru'},
+  {company:'Локо-Банк',name:'Локо-Вклад Плюс. Финуслуги',term:'95 дней',terms:'300 тыс.–30 млн ₽',rate:'13,3',promo:false,source:'https://finuslugi.ru/vklady/loko-vklad-plyus-finuslugi-37601',logo:'lockobank.ru'},
+  {company:'МТС Банк',name:'МТС Деньги · базовая ставка',term:'6 месяцев',terms:'от 10 тыс. ₽',rate:'13',promo:false,source:'https://finuslugi.ru/vklady/mts_bank_mts_dengi',logo:'mtsbank.ru'}
+);
+const lifeLogos = ['renlife.ru','soglasie-vita.ru','alfastrah.ru','ingos.ru','alfastrah.ru','alfastrah.ru','renlife.ru','renlife.ru','rshbins-life.ru','makslife.ru'];
+const lifeSources = [
+  'https://shop.renlife.ru/products/smart-plus',nszhSource,
+  'https://www.sravni.ru/invest-strahovanie/nszh/company/alfastrahovanie-jizn/',nszhSource,
+  'https://www.sravni.ru/invest-strahovanie/nszh/company/alfastrahovanie-jizn/',
+  'https://www.sravni.ru/invest-strahovanie/nszh/company/alfastrahovanie-jizn/',
+  'https://shop.renlife.ru/products/nszh-investor-universal-tlm-support',
+  'https://shop.renlife.ru/products/growing-capital',
+  'https://rshbins-life.ru/insurance-plans/savings/bezuslovnyy-dokhod-5-let/',nszhSource
+];
+Object.assign(life[4], {company:'АльфаСтрахование-Жизнь',name:'Fort Knox',term:'6 месяцев',terms:'от 50 тыс. ₽',rate:'14,5'});
+Object.assign(life[5], {company:'АльфаСтрахование-Жизнь',name:'Fort Knox',term:'12 месяцев',terms:'от 50 тыс. ₽',rate:'14,2'});
+Object.assign(life[6], {company:'Ренессанс Жизнь',name:'Финансовая опора',term:'5 лет',terms:'50 тыс.–45 млн ₽',rate:'16'});
+Object.assign(life[7], {company:'Ренессанс Жизнь',name:'Растущий капитал',term:'5 лет',terms:'50 тыс.–45 млн ₽',rate:'14'});
+Object.assign(life[8], {company:'РСХБ-Страхование жизни',name:'Безусловный доход',term:'5 лет',terms:'от 30 тыс. ₽',rate:'12,5'});
+Object.assign(life[9], {company:'МАКС страхование жизни',name:'Фиксированный доход',term:'20 месяцев',terms:'от 50 тыс. ₽',rate:'9,6'});
+life.forEach((item, i) => Object.assign(item, { source:lifeSources[i], logo:lifeLogos[i], promo:i === 0 || i === 3 }));
+life[0].terms = '30–500 тыс. ₽ · промопродукт, один полис';
+life[2].featured = true;
+life.sort((a, b) => Number(b.rate.replace(',', '.')) - Number(a.rate.replace(',', '.')));
+
 function el(tag, className, text) {
   const node = document.createElement(tag);
   if (className) node.className = className;
@@ -38,11 +82,29 @@ function el(tag, className, text) {
 
 function renderCards(target, items) {
   const root = document.getElementById(target);
+  root.replaceChildren();
   items.forEach((item, index) => {
-    const card = el('article', 'rate-card' + (index === 0 ? ' featured' : ''));
+    const card = el('article', 'rate-card' + (item.featured ? ' featured' : ''));
     card.append(el('div', 'rank', String(index + 1).padStart(2, '0')));
     const main = el('div', 'card-main');
-    main.append(el('p', '', item.company), el('h3', '', item.name), el('small', '', `${item.term} · ${item.terms}`));
+    const company = el('div', 'company-pill');
+    const logo = el('span', 'company-logo');
+    const img = el('img');
+    img.src = `https://www.google.com/s2/favicons?domain=${encodeURIComponent(item.logo)}&sz=64`;
+    img.alt = '';
+    img.loading = 'lazy';
+    img.onerror = () => { img.remove(); logo.textContent = item.company.slice(0, 1); };
+    logo.append(img);
+    company.append(logo, el('strong', '', item.company));
+    main.append(company, el('h3', '', item.name));
+    const facts = el('div', 'facts');
+    const term = el('span', 'fact');
+    term.append(el('small', '', 'Срок'), el('b', '', item.term));
+    const amount = el('span', 'fact');
+    amount.append(el('small', '', 'Сумма'), el('b', '', item.terms.split(' · ')[0]));
+    facts.append(term, amount);
+    main.append(facts);
+    if (item.terms.includes(' · ')) main.append(el('p', 'offer-note', item.terms.split(' · ').slice(1).join(' · ')));
     const action = el('div', 'source-action');
     const link = el('a', 'source-button', 'Источник');
     link.href = item.source;
@@ -55,13 +117,24 @@ function renderCards(target, items) {
     const rate = el('div', 'rate');
     if (item.prefix) rate.append(el('small', 'rate-prefix', item.prefix));
     rate.append(document.createTextNode(item.rate), el('sup', '', '%'), el('span', '', 'годовых'));
-    card.append(rate, el('div', `change ${item.kind}`, item.change));
+    card.append(rate);
+    if (item.kind === 'up' || item.kind === 'down') card.append(el('div', `change ${item.kind}`, item.change));
     root.append(card);
   });
 }
 
-renderCards('deposit-cards', deposits);
-renderCards('life-cards', life);
+function updateLists() {
+  const hidePromo = document.getElementById('hide-promo').checked;
+  const visibleDeposits = deposits.filter(item => !hidePromo || !item.promo).slice(0, 10);
+  const visibleLife = life.filter(item => !hidePromo || !item.promo).slice(0, 10);
+  renderCards('deposit-cards', visibleDeposits);
+  renderCards('life-cards', visibleLife);
+  document.getElementById('deposit-count').textContent = visibleDeposits.length;
+  document.getElementById('life-count').textContent = visibleLife.length;
+}
+
+document.getElementById('hide-promo').addEventListener('change', updateLists);
+updateLists();
 
 document.querySelectorAll('.tab').forEach((tab) => {
   tab.addEventListener('click', () => {
