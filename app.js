@@ -106,12 +106,13 @@ function renderCards(target, items) {
     main.append(facts);
     if (item.terms.includes(' · ')) main.append(el('p', 'offer-note', item.terms.split(' · ').slice(1).join(' · ')));
     const action = el('div', 'source-action');
-    const link = el('a', 'source-button', 'Источник');
+    const sourceHost = new URL(item.source).hostname.replace('www.', '');
+    const link = el('a', 'source-link', `Источник: ${sourceHost}`);
     link.href = item.source;
     link.target = '_blank';
     link.rel = 'noopener noreferrer';
     link.setAttribute('aria-label', `Источник для ${item.company}: ${item.name}, ${item.term}`);
-    action.append(link, el('span', 'source-domain', new URL(item.source).hostname.replace('www.', '')));
+    action.append(link);
     main.append(action);
     card.append(main);
     const rate = el('div', 'rate');
